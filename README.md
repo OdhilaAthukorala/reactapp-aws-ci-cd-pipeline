@@ -33,11 +33,10 @@ This project demonstrates a complete CI/CD pipeline for deploying a React applic
 
 ### 4. Deploy to Staging (S3)
 
-- Sync the contents of `build/` to the S3 bucket `dulith-2025514-staging`.
+- Sync the contents of `build/` to the S3 bucket `odhila-staging`.
 - Access the staging application at:
 
-  http://dulith-2025514-staging.s3-website-us-east-1.amazonaws.com
-
+  
 ### 5. Test Staging
 
 - Request `version.html` from the staging website.
