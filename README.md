@@ -48,9 +48,6 @@ This project demonstrates a complete CI/CD pipeline for deploying a React applic
 - Create a new application version using `Dockerrun.aws.json`.
 - Update the Elastic Beanstalk environment.
 
-Production URL
-
-http://mywebsite-env.eba-ftsbgqfk.us-east-1.elasticbeanstalk.com
 
 ## Environment Variables
 
